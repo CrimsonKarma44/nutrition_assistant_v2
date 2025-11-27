@@ -1,0 +1,41 @@
+food_name,category,calories_per_100g,protein_g_per_100g,carbs_g_per_100g,fats_g_per_100g,fiber_g_per_100g,is_vegetarian,is_vegan,is_keto_friendly,common_allergens
+Chicken,protein,206,21,4,13,0,0,0,1,none
+Goat meat,protein,130,21,10,9,0,0,0,0,none
+Beef,protein,181,32,1,4,0,0,0,1,none
+Catfish,protein,160,30,14,15,0,0,0,0,shellfish
+Tilapia,protein,143,24,0,6,0,0,0,1,none
+Mackerel (Titus),protein,159,28,8,16,0,0,0,1,none
+Eggs,protein,167,31,4,10,0,1,0,1,eggs
+Beans (black-eyed peas),protein,183,27,10,8,0,1,1,0,none
+Moi moi,protein,202,25,5,6,0,1,1,1,soy
+Akara,protein,177,18,2,10,0,1,1,1,none
+White rice,carbs,107,3,31,7,2,1,1,0,none
+Jollof rice,carbs,163,7,24,3,0,1,1,0,none
+Ofada rice,carbs,107,2,21,4,2,1,1,0,none
+Yam,carbs,115,5,26,4,0,1,1,0,none
+Plantain,carbs,138,8,21,1,0,1,1,0,none
+Eba (garri),carbs,135,8,24,3,0,1,1,0,none
+Fufu,carbs,168,5,22,0,0,1,1,0,none
+Semovita,carbs,151,4,27,6,5,1,1,0,gluten
+Tuwo,carbs,126,7,21,0,0,1,1,0,none
+Pounded yam,carbs,135,4,28,3,2,1,1,0,none
+Efo (spinach),vegetables,39,2,3,0,6,1,1,1,none
+Ugwu (pumpkin leaves),vegetables,32,1,4,0,3,1,1,1,none
+Waterleaf,vegetables,38,3,8,1,0,1,1,1,none
+Okra,vegetables,28,2,5,1,2,1,1,1,none
+Tomatoes,vegetables,16,4,7,0,5,1,1,1,none
+Bell peppers,vegetables,15,2,8,0,4,1,1,1,none
+Bitter leaf,vegetables,19,4,3,1,3,1,1,1,none
+Uziza leaves,vegetables,37,4,8,1,0,1,1,1,none
+Scent leaf,vegetables,30,2,4,0,1,1,1,1,none
+Garden egg,vegetables,31,2,8,0,2,1,1,1,eggs
+Palm oil,fats,318,10,5,33,0,1,1,1,none
+Groundnut oil,fats,303,3,12,32,0,1,1,0,nuts
+Coconut,fats,236,10,14,32,0,1,1,0,nuts
+Groundnuts,fats,286,8,2,22,0,1,1,1,nuts
+Shea butter,fats,217,10,3,28,0,1,1,1,none
+Avocado,fats,247,5,7,20,0,1,1,1,none
+Melon seeds (egusi),fats,308,2,14,25,0,1,1,0,none
+Coconut oil,fats,293,7,6,33,0,1,1,1,nuts
+Cashews,fats,334,11,2,28,0,1,1,1,nuts
+Palm kernel,fats,224,4,14,31,0,1,1,0,none
