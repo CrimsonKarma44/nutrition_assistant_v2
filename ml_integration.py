@@ -327,6 +327,7 @@ def generate_plan():
                 'recommended_timeline': ml_predictions['predicted_timeline_weeks'],
                 'ml_enabled': True
             }
+            print("was used")
         else:
             # Fallback to rule-based calculation
             target_calories = calc.calculate_target_calories(tdee, weight_diff, user_input['timeline'])
@@ -397,4 +398,4 @@ def ml_status():
         }), 200
 
 if __name__ == '__main__':
-    app.run(debug=True, port=5000)
+    app.run(debug=True, port=5000, host='0.0.0.0')

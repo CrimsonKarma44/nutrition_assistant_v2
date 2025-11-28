@@ -6,6 +6,11 @@ name = "pypi"
 [packages]
 flask = "*"
 werkzeug = "*"
+flask-cors = "*"
+joblib = "*"
+pandas = "*"
+matplotlib = "*"
+scikit-learn = "*"
 
 [dev-packages]
 

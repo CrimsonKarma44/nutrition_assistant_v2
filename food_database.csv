@@ -1,0 +1,41 @@
+food_name,category,calories_per_100g,protein_g_per_100g,carbs_g_per_100g,fats_g_per_100g,fiber_g_per_100g,is_vegetarian,is_vegan,is_keto_friendly,common_allergens
+Chicken Breast,protein,103,18,4,12,0,0,0,1,none
+Salmon,protein,110,18,6,13,0,0,0,1,none
+Tofu,protein,161,29,1,3,0,1,1,1,soy
+Lean Beef,protein,140,27,7,4,0,0,0,1,none
+Turkey,protein,170,31,3,5,0,0,0,1,none
+Eggs,protein,139,34,8,11,0,1,0,1,eggs
+Greek Yogurt,protein,154,28,9,12,0,1,0,1,dairy
+Cottage Cheese,protein,147,28,4,9,0,1,0,1,dairy
+Tuna,protein,163,34,9,12,0,0,0,1,none
+Lentils,protein,153,33,7,7,0,1,1,1,none
+Brown Rice,carbs,99,7,15,1,0,1,0,0,none
+Quinoa,carbs,114,3,26,2,0,1,0,0,none
+Oatmeal,carbs,143,7,19,3,0,1,0,0,none
+Sweet Potato,carbs,87,2,16,4,3,1,0,0,none
+Whole Wheat Bread,carbs,133,6,31,4,1,1,0,0,gluten
+Pasta,carbs,97,2,23,2,3,1,0,0,gluten
+White Rice,carbs,115,6,31,4,3,1,0,0,none
+Banana,carbs,82,2,34,2,7,1,0,0,none
+Apple,carbs,102,7,16,0,0,1,0,0,none
+Berries,carbs,115,4,23,3,2,1,0,0,none
+Broccoli,vegetables,44,2,4,0,6,1,1,1,none
+Spinach,vegetables,37,1,5,0,7,1,1,1,none
+Kale,vegetables,38,3,4,0,9,1,1,1,none
+Carrots,vegetables,39,2,5,1,5,1,1,1,none
+Tomatoes,vegetables,24,2,3,1,6,1,1,1,none
+Cauliflower,vegetables,26,1,7,1,1,1,1,1,none
+Bell Peppers,vegetables,47,3,9,1,8,1,1,1,none
+Zucchini,vegetables,35,2,5,0,1,1,1,1,none
+Green Beans,vegetables,36,2,9,0,2,1,1,1,none
+Asparagus,vegetables,20,1,9,0,5,1,1,1,none
+Avocado,fats,253,3,4,25,0,1,1,1,none
+Almonds,fats,260,6,6,21,0,1,1,1,nuts
+Olive Oil,fats,184,4,1,23,0,1,1,1,none
+Peanut Butter,fats,222,9,3,22,0,1,1,1,nuts
+Walnuts,fats,258,5,0,29,0,1,1,1,nuts
+Chia Seeds,fats,243,7,6,28,0,1,1,1,none
+Flaxseeds,fats,284,3,2,23,0,1,1,1,none
+Coconut Oil,fats,174,4,6,18,0,1,1,1,none
+Cashews,fats,267,9,4,20,0,1,1,1,nuts
+Cheese,fats,290,3,6,21,0,1,1,1,dairy
